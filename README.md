@@ -2,6 +2,10 @@
 
 # Laravel Rust Session Management
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-session-management?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-session-management/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-session-management/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-session-management/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-session-management?style=flat-square)](LICENSE.md)
+
 Manage [Laravel for Rust](https://laravel.com/rust) sessions stored with the `database` driver: list a user's active sessions (device, IP, last activity), revoke one, sign a user out everywhere else, and prune expired sessions (`session:prune`, scheduled daily).
 
 Rust port of [jeffersongoncalves/laravel-session-management](https://github.com/jeffersongoncalves/laravel-session-management).
