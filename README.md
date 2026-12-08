@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-session-management](https://github.com/
 
 ```toml
 [dependencies]
-laravel-rust-session-management = { git = "https://github.com/jeffersongoncalves/laravel-rust-session-management" }
+laravel-rust-session-management = "0.2"
 ```
 
 ```rust
