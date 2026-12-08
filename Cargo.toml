@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-session-management"
+name = "jeffersongoncalves-laravel-rust-session-management"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Manage database sessions in Laravel for Rust: list a user's devic
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-session-management"
 keywords = ["laravel", "sessions", "security", "authentication", "database"]
+
+[lib]
+name = "laravel_rust_session_management"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
