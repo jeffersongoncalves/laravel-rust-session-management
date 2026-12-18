@@ -7,7 +7,7 @@ use std::time::Duration;
 use laravel::config::{Config, Env};
 use laravel::console::clap;
 use laravel::container::Registrar;
-use laravel::db::{self, AnyConnection, Builder, col};
+use laravel::db::{self, Builder, Connection, col};
 use laravel::foundation::ServiceProvider;
 use laravel::time::Timestamp;
 
@@ -35,7 +35,7 @@ impl Session {
     }
 }
 
-fn connection() -> laravel::Result<AnyConnection> {
+fn connection() -> laravel::Result<Connection> {
     let config = laravel::config::config();
     match &config.session.connection {
         Some(name) => db::connection(name),
